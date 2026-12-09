@@ -1,0 +1,24 @@
+{
+	"name": "@openkeyhq/opencode-provider",
+	"version": "0.1.0",
+	"description": "OpenKey model provider for OpenCode: OpenAI, Anthropic, Google, DeepSeek and more with one OpenKey API key",
+	"type": "module",
+	"license": "MIT",
+	"author": "OpenKey",
+	"homepage": "https://openkey.ai",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/openkeyhq/opencode-openkey-provider.git"
+	},
+	"keywords": ["opencode", "opencode-plugin", "openkey", "llm", "provider"],
+	"exports": {
+		".": "./index.js"
+	},
+	"files": ["index.js", "openkey.js", "README.md", "LICENSE"],
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"test": "node --test --test-reporter=tap test/openkey.test.js"
+	}
+}
